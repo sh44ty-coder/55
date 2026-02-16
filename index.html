@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حجز فندق مكة</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:#f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.hotel-card{
+    background:#ffffff;
+    border-radius:12px;
+    box-shadow:0 3px 15px rgba(0,0,0,0.1);
+}
+
+.hotel-img{
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.rating-box{
+    background:#003580;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+.price{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.old-price{
+    text-decoration:line-through;
+    color:#888;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container mt-5">
+<div class="row justify-content-center">
+<div class="col-lg-10">
+
+<div class="row hotel-card align-items-center p-4">
+
+    <!-- الصورة -->
+    <div class="col-md-4">
+        <img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?q=80&w=1200&auto=format&fit=crop"
+             class="img-fluid hotel-img w-100">
+    </div>
+
+    <!-- التفاصيل -->
+    <div class="col-md-5">
+        <h5 class="fw-bold">فندق الصفوة رويال أوركيد – مكة</h5>
+        <p class="text-muted mb-1">يبعد 200 متر عن المسجد الحرام</p>
+
+        <p class="mb-1">غرفة مزدوجة • سرير كبير</p>
+        <p class="text-success fw-bold mb-1">إلغاء مجاني</p>
+        <p class="text-success">لا حاجة للدفع المسبق</p>
+    </div>
+
+    <!-- السعر والتقييم -->
+    <div class="col-md-3 text-end">
+
+        <div class="d-flex justify-content-end align-items-center mb-3">
+            <span class="me-2">جيد جداً</span>
+            <span class="rating-box">8.6</span>
+        </div>
+
+        <div class="old-price">750 ريال</div>
+        <div class="price">650 ريال</div>
+        <small class="text-muted">شامل الضريبة والرسوم</small>
+
+        <div class="mt-3">
+            <button class="btn btn-primary w-100">
+                عرض التوافر
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+</div>
+</div>
+
+</body>
+</html>
